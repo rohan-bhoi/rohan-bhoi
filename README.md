@@ -1,11 +1,11 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.png">
-  <img src="assets/hero-light.png" width="100%" alt="Rohan Bhoi, full stack developer in Ahmedabad, India. I build finance, AI and payments software that holds up in production. A dot portrait of Rohan stands on the right.">
+  <img src="assets/hero-light.png" width="100%" alt="Rohan Bhoi, full stack developer in Ahmedabad, India. I build SaaS, marketplace and AI software that holds up in production. A dot portrait of Rohan stands on the right.">
 </picture>
 
 ### Hey, I'm Rohan 👋
 
-Full stack developer and software engineer at EncodeDots in Ahmedabad, India. I build finance, AI and payments software with Angular, Node.js and MySQL, from the database schema and API to the finished screen. Right now that means an AI analyst, an AI report writer and usage-based billing for a B2B financial-modelling platform. Outside work I co-founded TypeBlink, a free AI autocomplete you can download today.
+Full stack developer and software engineer at EncodeDots in Ahmedabad, India. I build SaaS, marketplace and AI software with Angular, Next.js, Node.js and NestJS, from the database schema and API to the finished screen. Right now that means an AI analyst, an AI report writer and usage-based billing for a B2B financial-modelling platform, alongside a catering marketplace, a concussion-tracking platform for youth sport and a child-safety compliance SaaS. Outside work I co-founded TypeBlink, a free AI autocomplete you can download today.
 
 [![Website](https://img.shields.io/badge/rohanbhoi.site-0d6b52?style=for-the-badge&logo=googlechrome&logoColor=white)](https://rohanbhoi.site)
 [![TypeBlink](https://img.shields.io/badge/TypeBlink-live-c4ee4a?style=for-the-badge&labelColor=0f1412)](https://typeblink.site/)
@@ -40,8 +40,8 @@ Full stack developer and software engineer at EncodeDots in Ahmedabad, India. I 
   "name": "Rohan Bhoi",
   "role": "Full Stack Developer at EncodeDots",
   "location": "Ahmedabad, India",
-  "builds": "finance, AI and payments software",
-  "stack": ["Angular", "TypeScript", "Node.js", "Express", "MySQL", "Redis", "Docker"],
+  "builds": "SaaS, marketplace and AI software",
+  "stack": ["Angular", "Next.js", "TypeScript", "Node.js", "NestJS", "MySQL", "PostgreSQL", "Redis", "Docker"],
   "now": ["AI analyst", "AI report writer", "usage-based billing"],
   "co_founded": "TypeBlink",
   "open_to": "new opportunities"
@@ -59,13 +59,18 @@ Most of my work lives in private client repos, so these use codenames. Each link
 | [Narrative AI](https://rohanbhoi.site/projects/narrative-ai) | AI report writer for a model's statements, with an editor to question and refine it | Angular · Node.js · LLM agents |
 | [Meter Wallet](https://rohanbhoi.site/projects/meter-wallet) | Prepaid AI credit on every plan, so AI features are metered and billed fairly | Node.js · MySQL · payment gateway |
 | [SeatFlow](https://rohanbhoi.site/projects/seatflow) | Self-serve plans, seats and renewals that fail safe when a card is declined | Node.js · Sequelize · cron jobs |
+| [Platter Relay](https://rohanbhoi.site/projects/platter-relay) | Catering marketplace where one order spans several restaurants, with live courier tracking and Stripe Connect payouts | Next.js · Node.js · PostgreSQL |
+| [Sideline Check](https://rohanbhoi.site/projects/sideline-check) | Concussion tracking for youth sport: every test after a knock is measured against a healthy baseline | Node.js · MySQL · LLM agents |
+| [Guardian Console](https://rohanbhoi.site/projects/guardian-console) | Operator console for a child-safety compliance SaaS used by schools and childcare centres | Angular · NestJS · Prisma |
+| [Backer Circle](https://rohanbhoi.site/projects/backer-circle) | Crowdfunding platform with Stripe donations, founder and supporter chat, and role switching | React · Node.js · Stripe |
+| [Bulkline](https://rohanbhoi.site/projects/bulkline) | B2B wholesale portal with customer, supplier, account manager and admin panels | React · Node.js · Razorpay |
 
 <sub>More projects and the full write-ups are at [rohanbhoi.site](https://rohanbhoi.site/#work).</sub>
 
 ## Toolbox
 
 <a href="https://rohanbhoi.site/#skills">
-  <img src="https://skillicons.dev/icons?i=angular,ts,react,nextjs,redux,nodejs,express,prisma,py,flask,mysql,postgres,mongodb,redis,docker,nginx,aws,githubactions,git,gitlab,wordpress,sass&perline=11" alt="Angular, TypeScript, React, Next.js, Redux, Node.js, Express, Prisma, Python, Flask, MySQL, PostgreSQL, MongoDB, Redis, Docker, Nginx, AWS, GitHub Actions, Git, GitLab, WordPress, Sass">
+  <img src="https://skillicons.dev/icons?i=angular,ts,react,nextjs,redux,nodejs,express,nestjs,prisma,py,flask,mysql,postgres,mongodb,firebase,redis,docker,nginx,aws,githubactions,git,gitlab,wordpress,sass&perline=12" alt="Angular, TypeScript, React, Next.js, Redux, Node.js, Express, NestJS, Prisma, Python, Flask, MySQL, PostgreSQL, MongoDB, Firebase, Redis, Docker, Nginx, AWS, GitHub Actions, Git, GitLab, WordPress, Sass">
 </a>
 
 <br><br>
